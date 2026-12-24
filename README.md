@@ -8,10 +8,8 @@ I build AI tools, agent skills and full-stack apps, mostly in **Python**, **Type
 |---|---|
 | [motion-reel-skill](https://github.com/Atharva-Git01/motion-reel-skill) | Agent skill that renders product motion reels from code (Playwright + ffmpeg), with a self-updating error log. |
 | [Civil-Platform](https://github.com/Atharva-Git01/Civil-Platform) | 7-stage LangGraph pipeline for civil/architectural design automation, with local RAG and Ollama. |
-| [RaiyaRecuritment_Parser](https://github.com/Atharva-Git01/RaiyaRecuritment_Parser) | Agentic resume parsing and scoring pipeline with OCR and RAG evidence validation. |
 | [AutoFacts-AI](https://github.com/Atharva-Git01/AutoFacts-AI) | YouTube Shorts generator with a 3-model LLM Council for fact-checking. |
 | [ASR-DIVINE-website](https://github.com/Atharva-Git01/ASR-DIVINE-website) | Artisan bakery e-commerce site: Next.js 14, Supabase, tRPC, Razorpay. |
-| [Multi-Cloud-APP](https://github.com/Atharva-Git01/Multi-Cloud-APP) | FastAPI backend with a Kotlin Android client for multi-cloud management. |
 
 ## Tech
 
