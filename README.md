@@ -16,31 +16,31 @@ I build websites, online shops, reels and AI automation for small businesses. I 
 
 <a href="https://github.com/Atharva-Git01/ASR-DIVINE-website"><img align="left" width="360" src="images/bakery-shop.jpg" alt="ASR Divine shop home page with a search bar, menu links, the headline Crafted with rare cacao, made for you, and a photo of a chocolate box, cake and chocolate bars"></a>
 
+<kbd>A working prototype, not finished</kbd>
+
 ### [ASR Divine shop](https://github.com/Atharva-Git01/ASR-DIVINE-website)
 
 An online shop for a bakery and chocolate brand, with a cart, payment and an owner's area.
-
-*Working prototype, not finished.*
 
 <br clear="all"><br>
 
 <a href="https://github.com/Atharva-Git01/Immersive_Bakery_Website"><img align="left" width="360" src="images/bakery-walk-in.jpg" alt="A lit bakery storefront at night with an ASR DIVINE sign, a Fresh Pastries chalkboard and the words Scroll down to enter the bakery"></a>
 
+<kbd>Concept page, not a finished site</kbd>
+
 ### [Bakery walk-in page](https://github.com/Atharva-Git01/Immersive_Bakery_Website)
 
 A front page where scrolling takes you through the door to the counter, using AI-generated footage.
-
-*Concept page; menu photos and button are placeholders.*
 
 <br clear="all"><br>
 
 <a href="https://shanaya-land-blog.asr260303.workers.dev"><img align="left" width="360" src="images/shanaya-blog.jpg" alt="A blog article titled How to Plan a Birthday Celebration from Start to Finish, with a site menu and a highlighted quick answer"></a>
 
+<kbd>Live: click the title to visit it</kbd>
+
 ### [The Shanaya Diaries](https://shanaya-land-blog.asr260303.workers.dev)
 
 A blog of birthday, outfit and celebration ideas ([code](https://github.com/Atharva-Git01/shanaya-land-blog)).
-
-*Live.*
 
 <br clear="all"><br>
 
